@@ -1,0 +1,28 @@
+# ملفات البايثون (Python Artifacts)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# البيئات الافتراضية
+venv/
+env/
+myenv/
+my_rag_env/  # <--- البيئة الجديدة
+.vscode/     # <--- مجلد إعدادات VS Code
+
+# --- مفاتيح وأسرار API ---
+*.key
+*.secret
+.env           # <--- مفتاح Groq API
+*token*
+*.pem
+
+# --- ملفات البيانات والمجلدات الكبيرة ---
+research_papers/    # <--- مجلد PDF الثابت (اختياري)
+temp_uploaded_pdfs/ # <--- مجلد الملفات المؤقتة
+*.faiss             # <--- ملفات قاعدة بيانات FAISS
+
+# ملفات خاصة بنظام التشغيل
+.DS_Store
+Thumbs.db
